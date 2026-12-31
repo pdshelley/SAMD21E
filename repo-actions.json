@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "repo": "SAMD21E",
+  "protectedBranches": [
+    "main"
+  ],
+  "defaultRef": "main",
+  "timeoutSeconds": 1800,
+  "runTestsOnDeploy": false,
+  "targets": [
+    {
+      "id": "samd21e",
+      "type": "script",
+      "commands": {
+        "status": [
+          [
+            "git",
+            "log",
+            "-1",
+            "--oneline"
+          ]
+        ]
+      },
+      "healthChecks": []
+    }
+  ]
+}
